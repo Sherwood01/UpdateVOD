@@ -5,15 +5,15 @@ from datetime import datetime
 
 # 多个远程 VOD 地址和对应输出文件
 VOD_SOURCES = [
-    {"url": "http://vod.xwqin.com/output/vod.json", "output": "vod.json", "convert": False},
-    {"url": "http://vod.xwqin.com/output/xvod.json", "output": "xvod.json", "convert": False},
-    {"url": "http://vod.xwqin.com/output/20.json", "output": "20.json", "convert": False},
-    {"url": "http://vod.xwqin.com/output/32.json", "output": "32.json", "convert": False},
-    {"url": "http://vod.xwqin.com/output/98.json", "output": "98.json", "convert": False},
-    {"url": "http://vod.xwqin.com/output/118.json", "output": "118.json", "convert": False},
-    {"url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/refs/heads/main/LunaTV-config.json", "output": "all.json", "convert": False},
-    {"url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/refs/heads/main/jingjian.json", "output": "jingjian.json", "convert": False},
-    {"url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/refs/heads/main/jin18.json", "output": "jin18.json", "convert": False}
+    {"url": "http://vod.xwqin.com/output/vod.json", "output": "vod.txt", "convert": False},
+    {"url": "http://vod.xwqin.com/output/xvod.json", "output": "xvod.txt", "convert": False},
+    {"url": "http://vod.xwqin.com/output/20.json", "output": "20.txt", "convert": False},
+    {"url": "http://vod.xwqin.com/output/32.json", "output": "32.txt", "convert": False},
+    {"url": "http://vod.xwqin.com/output/98.json", "output": "98.txt", "convert": False},
+    {"url": "http://vod.xwqin.com/output/118.json", "output": "118.txt", "convert": False},
+    {"url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/refs/heads/main/LunaTV-config.json", "output": "all.txt", "convert": False},
+    {"url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/refs/heads/main/jingjian.json", "output": "jingjian.txt", "convert": False},
+    {"url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/refs/heads/main/jin18.json", "output": "jin18.txt", "convert": False}
 ]
 
 def convert_vod(vods):
